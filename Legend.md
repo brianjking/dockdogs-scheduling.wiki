@@ -1,0 +1,1 @@
+![Legend](http://imgur.com/vClFkmw)
